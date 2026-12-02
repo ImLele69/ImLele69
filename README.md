@@ -10,8 +10,6 @@ mostly in Java, Rust and C, based in Italy.
 - [Nautica](https://github.com/ImLele69/Nautica): build sail ships from blocks in Paper 1.21.8.
 - [ghostslot](https://github.com/ImLele69/ghostslot): Minecraft proxy to exploit duping
   by container desync on your own server.
-- [neon-heights](https://github.com/ImLele69/neon-heights): Roblox tycoon game written
-  in strict Luau, with 226 tests running outside of Studio.
 
 **Contributing to** [Leonida/mandy](https://github.com/ProjectLeonida/mandy) (D3D12
 to Vulkan, CPU emulation) and [gtv-triage](https://github.com/ImLele69/gtv-triage)
