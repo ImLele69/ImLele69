@@ -17,9 +17,3 @@ Smaller ones: [BalloonLift](https://github.com/ImLele69/BalloonLift) ties balloo
 build and flies it along a path, and [PetalTimer](https://github.com/ImLele69/PetalTimer)
 is a rose under a glass bell that drops its petals as a countdown. Both are Paper plugins
 built only from block displays
-
-#### Open source
-
-I contributed to [Leonida/mandy](https://github.com/ProjectLeonida/mandy) on the D3D12 to
-Vulkan layer and the CPU emulation, [these PRs](https://github.com/ProjectLeonida/mandy/pulls?q=is%3Apr+author%3AImLele69+is%3Amerged)
-got merged
